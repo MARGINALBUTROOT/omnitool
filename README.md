@@ -113,7 +113,7 @@ Varsayılan adres: `http://localhost:3000`
 
 <div align="center">
 
-**Built by [_rootx_](https://github.com/MARGINALBUTROOT)**  
+**Built by [#Rootx](https://github.com/MARGINALBUTROOT)**  
 [GitHub](https://github.com/MARGINALBUTROOT)
 
 </div>
